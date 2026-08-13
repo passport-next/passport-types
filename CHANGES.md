@@ -1,5 +1,9 @@
 # CHANGES for @passport-next/passport-types
 
+## 0.3.1
+
+- fix: bump peer dependency of `http-types`
+
 ## 0.3.0
 
 - chore: update `http-types`
