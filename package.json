@@ -1,0 +1,49 @@
+{
+  "name": "@passport-next/passport-types",
+  "version": "0.1.0",
+  "description": "Shared, augmentable type contracts for Passport Next and its strategies.",
+  "type": "module",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.d.ts",
+    "index.js"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "prepublishOnly": "pnpm check && pnpm attw",
+    "attw": "attw --pack . --profile esm-only node16",
+    "check": "tsc -p tsconfig.json"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/passport-next/passport-types.git"
+  },
+  "bugs": {
+    "url": "https://github.com/passport-next/passport-types/issues"
+  },
+  "homepage": "https://github.com/passport-next/passport-types#readme",
+  "keywords": [
+    "authentication",
+    "passport",
+    "strategy",
+    "types"
+  ],
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "@passport-next/http-types": "^0.1.0"
+  },
+  "devDependencies": {
+    "@arethetypeswrong/cli": "^0.18.5",
+    "@passport-next/http-types": "^0.1.0",
+    "typescript": "^7.0.2"
+  }
+}
