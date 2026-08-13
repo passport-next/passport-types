@@ -1,6 +1,6 @@
 {
   "name": "@passport-next/passport-types",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Shared, augmentable type contracts for Passport Next and its strategies.",
   "type": "module",
   "types": "./index.d.ts",

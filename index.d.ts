@@ -11,6 +11,3 @@ export interface Request extends HttpRequest {
   user?: User;
   authInfo?: AuthInfo;
 }
-
-/** An object with application-defined string-keyed properties. */
-export type GenericObject = Record<string, unknown>;
