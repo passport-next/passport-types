@@ -12,8 +12,8 @@ importers:
         specifier: ^0.18.5
         version: 0.18.5
       '@passport-next/http-types':
-        specifier: ^0.1.0
-        version: 0.1.0
+        specifier: ^0.2.0
+        version: 0.2.0
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -42,8 +42,8 @@ packages:
   '@loaderkit/resolve@1.0.6':
     resolution: {integrity: sha512-G8FdIoF5CypfwmD9rl8BXod5HDn8JqB0CCNBXDTaRZ+yRYhARrrSToX1zg1zy9jX3zLqigsELwhT4gNtkdQAUg==}
 
-  '@passport-next/http-types@0.1.0':
-    resolution: {integrity: sha512-KTSt/d2yKB7Lrwd+NPAFZIpAcCFPdxGLqD2iQsK8j9JgQcIP/ZGYu1R6Szu7OTaFJK1eyT7ytxyfFN4c7kYQPA==}
+  '@passport-next/http-types@0.2.0':
+    resolution: {integrity: sha512-zmCE7zOIdoa3USI/Qid3w0tvqA3t4AiOw2s79BPWpgKYWSymGH3VwzIr7MvCznmSIuVzAXZclRR3A8bPY17fYQ==}
 
   '@sindresorhus/is@4.6.0':
     resolution: {integrity: sha512-t09vSN3MdfsyCHoFcTRCH/iUtG7OJ0CsjzB8cjAmKc/va/kIgeDI/TxsigdncE/4be734m0cvIYwNaV4i2XqAw==}
@@ -397,7 +397,7 @@ snapshots:
     dependencies:
       '@braidai/lang': 1.1.2
 
-  '@passport-next/http-types@0.1.0': {}
+  '@passport-next/http-types@0.2.0': {}
 
   '@sindresorhus/is@4.6.0': {}
 
